@@ -6,6 +6,8 @@ This file serves as the unified entry point for the UI module
 
 from .streamlit_app import main
 
+import utils.transport
+import utils.session
 # Directly export main function for external calls
 __all__ = ["main"]
 
